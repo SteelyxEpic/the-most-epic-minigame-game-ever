@@ -37,7 +37,14 @@ Put the ore in and leave the stone out! Make sure to put all the ores in or else
 Hammer crazed madness!:
 Smash into the ore at the right power! Too much power and you might shatter it and too little....well you know what happens when there's too little (nothing~)
 
+Distress Disguise!:
+The aliens are after you! Quick! Make a disguise now!
 
+Wires Galore!:
+Oh no, the wires got disconnected! Quick! Fix them now!
+
+Weave It Out!:
+The aliens spotted you! Hurry! Dodge their attacks!
 
 Controls:
 All minigames will use either your mouse, arrow keys or space bar
