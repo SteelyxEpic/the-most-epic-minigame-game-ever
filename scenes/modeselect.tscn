@@ -153,8 +153,10 @@ popup/item_0/text = "Normal"
 popup/item_0/id = 0
 popup/item_1/text = "Hard"
 popup/item_1/id = 1
+popup/item_1/disabled = true
 popup/item_2/text = "Hell"
 popup/item_2/id = 2
+popup/item_2/disabled = true
 
 [node name="Button3" type="Button" parent="." unique_id=1269412452]
 offset_left = 456.0

@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://c4jwda20i2hdq" path="res://happytraveller.png" id="5_e54dn"]
 [ext_resource type="Texture2D" uid="uid://bs7reab3ggpvk" path="res://achieve.png" id="7_3yumr"]
 [ext_resource type="Texture2D" uid="uid://miemqrqgtn2v" path="res://th.png" id="8_cs5ya"]
+[ext_resource type="Texture2D" uid="uid://cymhsxcxbxtb0" path="res://shop.png" id="9_mykxm"]
 
 [sub_resource type="Animation" id="Animation_mykxm"]
 length = 0.001
@@ -202,8 +203,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_right = 1198.0
-offset_bottom = 701.0
+offset_left = 13.0
+offset_top = 1.0
+offset_right = 1211.0
+offset_bottom = 702.0
 grow_horizontal = 2
 grow_vertical = 2
 pivot_offset = Vector2(655, 398)
@@ -278,6 +281,26 @@ scale = Vector2(0.6455027, 0.88861084)
 texture = ExtResource("8_cs5ya")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="acheivements" unique_id=161657905]
+libraries/ = SubResource("AnimationLibrary_frs5l")
+
+[node name="shop" type="TextureButton" parent="." unique_id=1343382649]
+offset_left = 517.0
+offset_top = 204.0
+offset_right = 1329.0
+offset_bottom = 612.0
+rotation = -0.08726646
+scale = Vector2(0.20513076, 0.22628874)
+pivot_offset = Vector2(456.9834, 244.21167)
+texture_normal = ExtResource("9_mykxm")
+
+[node name="Th" type="Sprite2D" parent="shop" unique_id=1620593664]
+visible = false
+position = Vector2(203.87006, 15.716336)
+rotation = -0.983564
+scale = Vector2(0.8158159, 1.1421435)
+texture = ExtResource("8_cs5ya")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="shop" unique_id=748790740]
 libraries/ = SubResource("AnimationLibrary_frs5l")
 
 [node name="delete" type="Button" parent="." unique_id=1669454440]

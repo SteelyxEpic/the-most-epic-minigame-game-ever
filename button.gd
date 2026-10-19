@@ -7,6 +7,9 @@ extends Node2D
 @onready var achieve:TextureButton = $acheivements
 @onready var achievebling:Sprite2D = $acheivements/Th
 @onready var achieveanim:AnimationPlayer = $acheivements/AnimationPlayer
+@onready var shop:TextureButton = $shop
+@onready var shopbling:Sprite2D = $shop/Th
+@onready var shopanim:AnimationPlayer = $shop/AnimationPlayer
 @onready var buttoncontainer: VBoxContainer = $VBoxContainer
 
 var current_tween: Tween
@@ -25,6 +28,15 @@ func _ready() -> void:
 	achieve.mouse_exited.connect(func():
 		achieve.scale -= Vector2(0.1, 0.1)
 		achievebling.hide())
+	shopanim.play("thorpy")
+	shop.pressed.connect(func():
+		Transtition.trans("shop"))
+	shop.mouse_entered.connect(func():
+		shop.scale += Vector2(0.1, 0.1)
+		shopbling.show())
+	shop.mouse_exited.connect(func():
+		shop.scale -= Vector2(0.1, 0.1)
+		shopbling.hide())
 
 func delete():
 	Global.override()
@@ -33,6 +45,7 @@ func _on_button_3_pressed() -> void:
 	Global.speed = 1
 	Global.test = false
 	Global.lives = 5
+	Global.lost = false
 	Global.minigames_done = 0
 	for i in buttoncontainer.get_children():
 		i.disabled = true

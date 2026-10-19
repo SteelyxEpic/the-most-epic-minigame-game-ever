@@ -5,8 +5,13 @@ extends Node2D
 var time : float
 var initialtime : float
 var cont: bool = true
+var stop: bool = false
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Global.watch.connect(func():
+		if not stop:
+			TIMER.stop()
+		)
 	TIMER.timeout.connect(increase)
 
 
@@ -18,8 +23,9 @@ func increase():
 		clock.get_node("TextureRect").rotation_degrees = temp
 		
 	
-func Timer(start_time: float): # making a new function for timer countdown!
+func Timer(start_time: float, require = false): # making a new function for timer countdown!
 	TIMER.start()
+	stop = require
 	initialtime = start_time
 	time = start_time
 	while time > 0 && !Transtition.transtitioning:

@@ -12,6 +12,7 @@ func _ready() -> void:
 	Global.difficulty = "Normal"
 	Global.gamemode = "ori"
 	arrowanim.play("arrows")
+	_on_option_button_item_selected(0)
 	for i in Global.data["Gamemodes"]:
 		option.set_item_disabled(i - 1, false)
 
@@ -28,6 +29,13 @@ func _on_button_3_pressed() -> void:
 
 func _on_option_button_item_selected(index: int) -> void:
 	Global.gamemode = backgrounds.keys()[index]
+	$OptionButton2.set_item_disabled(1, true)
+	$OptionButton2.set_item_disabled(2, true)
+	if Global.data["Difficulty"].count(float(index + 1)) >= 1:
+		$OptionButton2.set_item_disabled(1, false)
+		if Global.data["Difficulty"].count(float(index + 1)) >= 2:
+			$OptionButton2.set_item_disabled(2, false)
+		
 	bg.texture = backgrounds[Global.gamemode] 
 
 

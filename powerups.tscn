@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://c5mrkkk4kbnp0"]
+
+[ext_resource type="Texture2D" uid="uid://yc7tc4sl4l45" path="res://export.png" id="1_iwpdf"]
+[ext_resource type="Script" uid="uid://d3suvj2y65ram" path="res://powerups.gd" id="1_uv62d"]
+[ext_resource type="Texture2D" uid="uid://dqfd2rohy5ubp" path="res://stopwatch.png" id="2_uv62d"]
+[ext_resource type="Texture2D" uid="uid://byqj0yk0u4q4w" path="res://heartstring.png" id="3_cjlq7"]
+
+[node name="Powerups" type="Node2D" unique_id=1562466521]
+z_index = 100
+script = ExtResource("1_uv62d")
+
+[node name="canvas" type="CanvasLayer" parent="." unique_id=1014935026]
+visible = false
+
+[node name="skip" type="TextureButton" parent="canvas" unique_id=315540163]
+process_mode = 3
+show_behind_parent = true
+offset_left = -227.0
+offset_top = 104.000015
+offset_right = 354.0
+offset_bottom = 357.0
+scale = Vector2(0.2364059, 0.22319727)
+pivot_offset = Vector2(287.64096, 129.92969)
+texture_normal = ExtResource("1_iwpdf")
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="canvas/skip" unique_id=102480859]
+layout_mode = 0
+offset_left = 103.039116
+offset_top = 246.73352
+offset_right = 479.5103
+offset_bottom = 372.18298
+theme_override_font_sizes/normal_font_size = 70
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="heart" type="TextureButton" parent="canvas" unique_id=1352910990]
+process_mode = 3
+show_behind_parent = true
+offset_left = -81.99999
+offset_top = 301.0
+offset_right = 215.0
+offset_bottom = 565.0
+scale = Vector2(0.2364059, 0.22676839)
+pivot_offset = Vector2(148.05048, 132.29346)
+texture_normal = ExtResource("3_cjlq7")
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="canvas/heart" unique_id=521240243]
+layout_mode = 0
+offset_left = -34.053658
+offset_top = 258.88318
+offset_right = 342.41754
+offset_bottom = 384.33264
+theme_override_font_sizes/normal_font_size = 70
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="watch" type="TextureButton" parent="canvas" unique_id=505706723]
+process_mode = 3
+show_behind_parent = true
+offset_left = -135.0
+offset_top = 117.99998
+offset_right = 262.0
+offset_bottom = 521.0
+scale = Vector2(0.2364059, 0.22319727)
+pivot_offset = Vector2(203.04065, 215.0564)
+texture_normal = ExtResource("2_uv62d")
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="canvas/watch" unique_id=613126133]
+layout_mode = 0
+offset_left = 12.518089
+offset_top = 385.05682
+offset_right = 388.9893
+offset_bottom = 510.5063
+theme_override_font_sizes/normal_font_size = 70
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1

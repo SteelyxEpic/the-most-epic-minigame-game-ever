@@ -3,11 +3,22 @@ extends Node2D
 @onready var themed_timer: Node2D = $Time
 @onready var stranded: Sprite2D = $Stranded
 @onready var refine = [load("res://refinewin.png"), load("res://refinelose.png")]
+@onready var alien = [load("res://alienwin.png"), load("res://alienlose.png")]
 @onready var text:RichTextLabel = $RichTextLabel
 @export var win: bool
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Powerups.find_child("canvas").hide()
+	if win:
+		var index = Global.backgrounds.keys().find(Global.gamemode) + 1
+		if Global.data["Difficulty"].count(index) == 1:
+			if Global.difficulty == "Hard":
+				Global.data["Difficulty"].append(index)
+				Acheivements.alerts.append("New difficulty: Hell mode Unlocked")
+		elif Global.data["Difficulty"].count(index) == 0:
+			Global.data["Difficulty"].append(index)
+			Acheivements.alerts.append("New difficulty: Hard mode Unlocked")
 	$Button.pressed.connect(func():
 		Transtition.trans("title_screen"))
 	if Global.gamemode == "stranded":
@@ -18,6 +29,12 @@ func _ready() -> void:
 		else:
 			Global.new(0, 2) #stranded gamemode
 	elif Global.gamemode == "refined":
+		stranded.show()
+		if win:
+			stranded.texture = alien[0]
+		else:
+			stranded.texture = alien[1]
+	elif Global.gamemode == "hideout":
 		stranded.show()
 		if win:
 			stranded.texture = refine[0]

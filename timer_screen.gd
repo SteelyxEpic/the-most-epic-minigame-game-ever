@@ -14,8 +14,12 @@ extends Node2D
 var time
 
 func _ready() -> void:
+	if Global.minigames_done >= Global.minigames_doing and Global.gamemode != "infinity":
+		get_tree().change_scene_to_file("res://scenes/win.tscn")
+		return
+	Powerups.find_child("canvas").show()
 	Global.save()
-	coin.get_node("RichTextLabel").text = "x"+str(Global.data["coins"])
+	coin.get_node("RichTextLabel").text = "x"+str(int(Global.data["coins"]))
 	bg.texture = Global.backgrounds[Global.gamemode]
 	var rng = RandomNumberGenerator.new()
 	rng.randomize()
@@ -23,23 +27,26 @@ func _ready() -> void:
 	level.text = "Level " + str(Global.minigames_done + 1) 
 	for i in range(4 - Global.lives if Global.lost else 5 - Global.lives):
 		lives.get_child(i).texture = broken
+	var next = 0
+	if Global.gamemode == "infinity":
+		next = randi_range(1, 15)
+	else:
+		var range: Vector2 = Global.levels[Global.gamemode]
+		next = randi_range(range.x, range.y)
+	
+	$mini.text = (Global.minigamesinfo[next - 1]["name"])
+	while Transtition.transtitioning:
+		await get_tree().process_frame
+	Global.heart.connect(func():
+		lives.get_child(4 - Global.lives).texture = lives.get_child(5 - Global.lives).texture
+		Global.lives += 1)
 	if Global.lost:
 		await shake(lives.get_child(4 - Global.lives))
 	if Global.lives > 0:
 		Global.minigames_done = Global.minigames_done + 1
-		if Global.minigames_done > Global.minigames_doing and Global.gamemode != "infinity":
-			get_tree().change_scene_to_file("res://scenes/win.tscn")
-			return
+		
 		Global.speed += 0.05
 		Global.save()
-		var next = 0
-		if Global.gamemode == "infinity":
-			next = randi_range(1, 15)
-		else:
-			var range: Vector2 = Global.levels[Global.gamemode]
-			next = randi_range(range.x, range.y)
-		
-		$mini.text = (Global.minigamesinfo[next - 1]["name"])
 		await Timer(5.0 / Global.speed) # using the function created
 		Global.data["achieve"]["minigames_played"] += 1
 		Global.data["coins"] += 1

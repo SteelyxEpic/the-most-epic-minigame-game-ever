@@ -50,26 +50,27 @@ func hoverleft():
 	hovering = true
 
 func click(num: int):
-	if not presses.x == num:
-		presses = Vector2(num, 1)
-	else:
-		presses.y += 1
-	if presses.y == pressneeded:
-		presses.y = 0
-		sound.play()
-		print(num)
-		if order[index] == num:
-			index += 1
-			if index == len(order):
-				for i in buttons.get_children():
-					i.disabled = true
-				
-				Transtition.trans("level_scene")
+	if not Transtition.transtitioning:
+		if not presses.x == num:
+			presses = Vector2(num, 1)
 		else:
-			Global.lost = true
-			Global.minigames_done -= 1 #go back a minigame
-			Global.lives -= 1 # lose ur lives
-			Transtition.trans("level_scene")
+			presses.y += 1
+		if presses.y == pressneeded:
+			presses.y = 0
+			sound.play()
+			print(num)
+			if order[index] == num:
+				index += 1
+				if index == len(order):
+					for i in buttons.get_children():
+						i.disabled = true
+					
+					Transtition.trans("level_scene")
+			else:
+				Global.lost = true
+				Global.minigames_done -= 1 #go back a minigame
+				Global.lives -= 1 # lose ur lives
+				Transtition.trans("level_scene")
 		
 
 func wait(seconds: float) -> void: # write this simple function out for wait!

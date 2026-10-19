@@ -16,11 +16,11 @@ func _ready() -> void:
 		add_child(instance)
 		instance.position = Vector2(randf_range(0, get_viewport_rect().size.x/10)*10, randf_range(0, get_viewport_rect().size.y/10)*10)
 		instance.target = $Ship
-	await themed_timer.Timer(2.0 / Global.speed) #accessing a function from this node
+	await themed_timer.Timer(2.0 / Global.speed, true) #accessing a function from this node
 	emit_signal("aim")
-	await themed_timer.Timer(3.0 / Global.speed) #accessing a function from this node
+	await themed_timer.Timer(3.0 / Global.speed, true) #accessing a function from this node
 	emit_signal("fire")
-	await themed_timer.Timer(1.0 / Global.speed) #accessing a function from this node
+	await themed_timer.Timer(1.0 / Global.speed, true) #accessing a function from this node
 	Transtition.trans("level_scene") 
 
 func lose():

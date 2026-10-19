@@ -13,7 +13,7 @@ func _ready() -> void:
 	while Transtition.transtitioning:
 		await get_tree().process_frame
 	summon()
-	await time.Timer(5.0 * Global.speed * (1.5 if Global.difficulty == "Hard" else (2 if Global.difficulty == "Hell" else 1)))
+	await time.Timer(5.0 * Global.speed * (1.5 if Global.difficulty == "Hard" else (2 if Global.difficulty == "Hell" else 1)), true)
 	#after this is completed...
 	timer_end = true 
 	
@@ -48,7 +48,7 @@ func summon():
 				asteriod_instance.position = Vector2(get_viewport_rect().size.x, rng.randf_range(0, get_viewport_rect().size.y/5) * 5)
 		asteriod_instance.get_child(0).get_child(1).area_entered.connect(shape_entered)
 		
-		await wait((delay/Global.speed)/2 if Global.difficulty == "Hard" else (3 if Global.difficulty == "Hell" else 1))
+		await wait((delay/Global.speed)/(2 if Global.difficulty == "Hard" else (3 if Global.difficulty == "Hell" else 1)))
 	
 	
 func wait(seconds: float) -> void: # write this simple function out for wait!

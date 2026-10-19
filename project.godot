@@ -28,6 +28,7 @@ buses/default_bus_layout="uid://dpy0xjl15bgyy"
 [autoload]
 
 Transtition="*uid://nisbcf35qfwy"
+Powerups="*uid://c5mrkkk4kbnp0"
 Global="*uid://byoulyi6dp4yg"
 Music="*uid://cy1hw1hfpvkni"
 Acheivements="*uid://cux42t6kyeo41"

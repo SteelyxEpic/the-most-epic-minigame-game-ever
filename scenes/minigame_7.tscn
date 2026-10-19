@@ -13,7 +13,7 @@ script = ExtResource("1_f4oek")
 minigameseven = true
 
 [node name="Coolbg3" type="Sprite2D" parent="." unique_id=1392617612]
-position = Vector2(577, 270)
+position = Vector2(575, 277)
 scale = Vector2(1.6149554, 1.8269231)
 texture = ExtResource("2_f4oek")
 
