@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://csvefcad8ptoi" path="res://gear.png" id="5_dc4i4"]
 [ext_resource type="Texture2D" uid="uid://c4jwda20i2hdq" path="res://happytraveller.png" id="5_e54dn"]
 [ext_resource type="Texture2D" uid="uid://bs7reab3ggpvk" path="res://achieve.png" id="7_3yumr"]
+[ext_resource type="FontFile" uid="uid://cjae8gkiibuws" path="res://Firsttest-Regular.ttf" id="7_tklts"]
 [ext_resource type="Texture2D" uid="uid://miemqrqgtn2v" path="res://th.png" id="8_cs5ya"]
 [ext_resource type="Texture2D" uid="uid://cymhsxcxbxtb0" path="res://shop.png" id="9_mykxm"]
 
@@ -250,16 +251,19 @@ theme_override_constants/separation = 30
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=1599450657]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 60
 text = "Play!"
 
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=339284271]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 60
 text = "Settings"
 
 [node name="Button" type="Button" parent="VBoxContainer" unique_id=2097902920]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 60
 text = "Quit ;-;"
 
@@ -304,10 +308,11 @@ texture = ExtResource("8_cs5ya")
 libraries/ = SubResource("AnimationLibrary_frs5l")
 
 [node name="delete" type="Button" parent="." unique_id=1669454440]
-offset_left = 1020.0
-offset_top = 599.0
-offset_right = 1140.0
-offset_bottom = 635.0
+offset_left = 976.0
+offset_top = 598.0
+offset_right = 1141.0
+offset_bottom = 634.0
+theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 20
 text = "Delete save"
 
@@ -316,6 +321,7 @@ offset_left = 21.0
 offset_top = 543.0
 offset_right = 297.0
 offset_bottom = 618.0
+theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 40
 text = "Minigames!"
 

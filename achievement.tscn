@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dsw7o4fa8t44q"]
 
 [ext_resource type="Texture2D" uid="uid://cckre737h6dkb" path="res://achiece.png" id="1_1thjv"]
+[ext_resource type="FontFile" uid="uid://cjae8gkiibuws" path="res://Firsttest-Regular.ttf" id="2_by1ap"]
 
 [node name="Achievement" type="Node2D" unique_id=1695346173]
 
@@ -20,6 +21,7 @@ offset_right = 547.12665
 offset_bottom = 232.66666
 scale = Vector2(1.985, 1.985)
 theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("2_by1ap")
 theme_override_font_sizes/normal_font_size = 40
 text = "Test test"
 horizontal_alignment = 1
@@ -32,6 +34,7 @@ offset_right = 574.3572
 offset_bottom = 404.6667
 scale = Vector2(1.985, 1.985)
 theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("2_by1ap")
 theme_override_font_sizes/normal_font_size = 50
 text = "Test test"
 horizontal_alignment = 1
