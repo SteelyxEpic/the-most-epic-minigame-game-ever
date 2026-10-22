@@ -7,9 +7,48 @@
 [ext_resource type="Texture2D" uid="uid://csvefcad8ptoi" path="res://gear.png" id="5_dc4i4"]
 [ext_resource type="Texture2D" uid="uid://c4jwda20i2hdq" path="res://happytraveller.png" id="5_e54dn"]
 [ext_resource type="Texture2D" uid="uid://bs7reab3ggpvk" path="res://achieve.png" id="7_3yumr"]
-[ext_resource type="FontFile" uid="uid://cjae8gkiibuws" path="res://Firsttest-Regular.ttf" id="7_tklts"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="7_tklts"]
 [ext_resource type="Texture2D" uid="uid://miemqrqgtn2v" path="res://th.png" id="8_cs5ya"]
 [ext_resource type="Texture2D" uid="uid://cymhsxcxbxtb0" path="res://shop.png" id="9_mykxm"]
+[ext_resource type="Texture2D" uid="uid://w16xs458pf6m" path="res://awesomebg2.png" id="11_u26n3"]
+
+[sub_resource type="Animation" id="Animation_u26n3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.08726646]
+}
+
+[sub_resource type="Animation" id="Animation_ib7db"]
+resource_name = "thorpy"
+length = 0.46666667
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4666667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.08726646, 0.08726646]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_frs5l"]
+_data = {
+&"RESET": SubResource("Animation_u26n3"),
+&"thorpy": SubResource("Animation_ib7db")
+}
 
 [sub_resource type="Animation" id="Animation_mykxm"]
 length = 0.001
@@ -157,44 +196,6 @@ _data = {
 &"gearspin": SubResource("Animation_cs5ya")
 }
 
-[sub_resource type="Animation" id="Animation_u26n3"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-0.08726646]
-}
-
-[sub_resource type="Animation" id="Animation_ib7db"]
-resource_name = "thorpy"
-length = 0.46666667
-loop_mode = 2
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:rotation")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.4666667),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [-0.08726646, 0.08726646]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_frs5l"]
-_data = {
-&"RESET": SubResource("Animation_u26n3"),
-&"thorpy": SubResource("Animation_ib7db")
-}
-
 [node name="TitleScreen" type="Node2D" unique_id=612877808]
 script = ExtResource("1_sa3yf")
 
@@ -226,46 +227,6 @@ texture = ExtResource("4_mgrm8")
 position = Vector2(596, 140.00002)
 scale = Vector2(0.40728784, 0.4477539)
 texture = ExtResource("4_mgrm8")
-
-[node name="Traveller" type="Sprite2D" parent="." unique_id=1905583530]
-position = Vector2(-198, 445)
-scale = Vector2(-1, 1)
-texture = ExtResource("5_e54dn")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Traveller" unique_id=1535437021]
-libraries/ = SubResource("AnimationLibrary_u26n3")
-
-[node name="Gear" type="Sprite2D" parent="." unique_id=2021045265]
-position = Vector2(1332, 447)
-texture = ExtResource("5_dc4i4")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Gear" unique_id=145485099]
-libraries/ = SubResource("AnimationLibrary_mykxm")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1011763488]
-offset_left = 380.0
-offset_top = 275.0
-offset_right = 776.0
-offset_bottom = 610.0
-theme_override_constants/separation = 30
-
-[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1599450657]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("7_tklts")
-theme_override_font_sizes/font_size = 60
-text = "Play!"
-
-[node name="Button2" type="Button" parent="VBoxContainer" unique_id=339284271]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("7_tklts")
-theme_override_font_sizes/font_size = 60
-text = "Settings"
-
-[node name="Button" type="Button" parent="VBoxContainer" unique_id=2097902920]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("7_tklts")
-theme_override_font_sizes/font_size = 60
-text = "Quit ;-;"
 
 [node name="acheivements" type="TextureButton" parent="." unique_id=1245705427]
 offset_left = 23.0
@@ -307,6 +268,46 @@ texture = ExtResource("8_cs5ya")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="shop" unique_id=748790740]
 libraries/ = SubResource("AnimationLibrary_frs5l")
 
+[node name="Traveller" type="Sprite2D" parent="." unique_id=1905583530]
+position = Vector2(-198, 445)
+scale = Vector2(-1, 1)
+texture = ExtResource("5_e54dn")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Traveller" unique_id=1535437021]
+libraries/ = SubResource("AnimationLibrary_u26n3")
+
+[node name="Gear" type="Sprite2D" parent="." unique_id=2021045265]
+position = Vector2(1332, 447)
+texture = ExtResource("5_dc4i4")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Gear" unique_id=145485099]
+libraries/ = SubResource("AnimationLibrary_mykxm")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1011763488]
+offset_left = 380.0
+offset_top = 275.0
+offset_right = 776.0
+offset_bottom = 610.0
+theme_override_constants/separation = 30
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1599450657]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_tklts")
+theme_override_font_sizes/font_size = 60
+text = "Play!"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=339284271]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_tklts")
+theme_override_font_sizes/font_size = 60
+text = "Settings"
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=2097902920]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("7_tklts")
+theme_override_font_sizes/font_size = 60
+text = "Quit ;-;"
+
 [node name="delete" type="Button" parent="." unique_id=1669454440]
 offset_left = 976.0
 offset_top = 598.0
@@ -325,6 +326,46 @@ theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 40
 text = "Minigames!"
 
+[node name="rusure" type="Node2D" parent="." unique_id=26350214]
+visible = false
+position = Vector2(976, 598)
+
+[node name="TextureRect" type="TextureRect" parent="rusure" unique_id=424743002]
+offset_left = -1012.0
+offset_top = -678.0
+offset_right = 291.0
+offset_bottom = 121.0
+texture = ExtResource("11_u26n3")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="rusure" unique_id=2048206080]
+offset_left = -918.0
+offset_top = -548.0
+offset_right = 138.0
+offset_bottom = -397.0
+theme_override_fonts/normal_font = ExtResource("7_tklts")
+theme_override_font_sizes/normal_font_size = 60
+text = "Are you sure you want to delete your save?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="rusure" unique_id=1366993829]
+offset_left = -922.0
+offset_top = -288.0
+offset_right = -453.0
+offset_bottom = -44.0
+theme_override_fonts/font = ExtResource("7_tklts")
+theme_override_font_sizes/font_size = 40
+text = "NO! I changed my mind!"
+
+[node name="Button2" type="Button" parent="rusure" unique_id=793520596]
+offset_left = -358.0
+offset_top = -288.0
+offset_right = 156.0
+offset_bottom = -44.0
+theme_override_fonts/font = ExtResource("7_tklts")
+theme_override_font_sizes/font_size = 40
+text = "YES! Delete it!"
+
 [connection signal="mouse_entered" from="VBoxContainer/Button3" to="." method="_on_button_3_mouse_entered"]
 [connection signal="mouse_exited" from="VBoxContainer/Button3" to="." method="_on_button_3_mouse_exited"]
 [connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
@@ -332,4 +373,6 @@ text = "Minigames!"
 [connection signal="mouse_exited" from="VBoxContainer/Button2" to="." method="_on_button_2_mouse_exited"]
 [connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
 [connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="delete" to="." method="delete"]
+[connection signal="pressed" from="delete" to="." method="rusure"]
+[connection signal="pressed" from="rusure/Button" to="." method="changedmymind"]
+[connection signal="pressed" from="rusure/Button2" to="." method="delete"]

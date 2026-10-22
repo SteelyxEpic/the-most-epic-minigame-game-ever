@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://11427jiqqbgy" path="res://Settings.gd" id="1_5p8wc"]
 [ext_resource type="AudioStream" uid="uid://d1jyvtr8ejeqf" path="res://liecio-collect-points-190037.mp3" id="2_6wm04"]
 [ext_resource type="Texture2D" uid="uid://7obo83rent2p" path="res://spacebg.png" id="2_f4mfi"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="4_f4mfi"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cs5ya"]
 border_width_left = 35
@@ -56,10 +57,11 @@ step = 0.02
 value = 0.5
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1611668228]
-offset_left = 259.0
+offset_left = 234.0
 offset_top = 181.0
 offset_right = 368.0
 offset_bottom = 255.0
+theme_override_fonts/normal_font = ExtResource("4_f4mfi")
 theme_override_font_sizes/normal_font_size = 52
 text = "SFX"
 horizontal_alignment = 1
@@ -79,10 +81,11 @@ step = 0.02
 value = 0.5
 
 [node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=546011877]
-offset_left = 240.0
+offset_left = 218.0
 offset_top = 465.0
 offset_right = 399.0
 offset_bottom = 539.0
+theme_override_fonts/normal_font = ExtResource("4_f4mfi")
 theme_override_font_sizes/normal_font_size = 52
 text = "Music"
 horizontal_alignment = 1
@@ -93,6 +96,7 @@ offset_left = 41.0
 offset_top = 30.0
 offset_right = 188.0
 offset_bottom = 121.0
+theme_override_fonts/font = ExtResource("4_f4mfi")
 theme_override_font_sizes/font_size = 60
 text = "Back"
 

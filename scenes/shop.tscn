@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bgto6hf5og5p" path="res://paper.png" id="2_ajxib"]
 [ext_resource type="Texture2D" uid="uid://dqfd2rohy5ubp" path="res://stopwatch.png" id="3_2fc2m"]
 [ext_resource type="Texture2D" uid="uid://byqj0yk0u4q4w" path="res://heartstring.png" id="4_8r1wq"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="7_m4ofw"]
 [ext_resource type="Texture2D" uid="uid://cwiyrlwwkrx4f" path="res://coins.png" id="7_y6sft"]
 
 [node name="shop" type="Node2D" unique_id=1212709675]
@@ -27,6 +28,7 @@ offset_left = 20.0
 offset_top = 15.0
 offset_right = 246.0
 offset_bottom = 118.0
+theme_override_fonts/font = ExtResource("7_m4ofw")
 theme_override_font_sizes/font_size = 60
 text = "Return"
 
@@ -62,22 +64,28 @@ offset_left = 124.0
 offset_top = 173.0
 offset_right = 469.0
 offset_bottom = 326.0
-theme_override_font_sizes/normal_font_size = 100
+theme_override_fonts/normal_font = ExtResource("7_m4ofw")
+theme_override_font_sizes/normal_font_size = 80
 text = "Watch"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="coin" type="RichTextLabel" parent="." unique_id=584122563]
 offset_left = 599.0
 offset_top = 176.0
 offset_right = 754.0
 offset_bottom = 329.0
+theme_override_fonts/normal_font = ExtResource("7_m4ofw")
 theme_override_font_sizes/normal_font_size = 100
 text = "0"
+vertical_alignment = 1
 
 [node name="desc" type="RichTextLabel" parent="." unique_id=1127938647]
 offset_left = 136.0
 offset_top = 495.0
 offset_right = 767.0
 offset_bottom = 642.0
+theme_override_fonts/normal_font = ExtResource("7_m4ofw")
 theme_override_font_sizes/normal_font_size = 50
 text = "-"
 
@@ -86,6 +94,7 @@ offset_left = 783.0
 offset_top = 570.0
 offset_right = 1147.0
 offset_bottom = 642.0
+theme_override_fonts/normal_font = ExtResource("7_m4ofw")
 theme_override_font_sizes/normal_font_size = 50
 text = "You have: -"
 
@@ -107,6 +116,7 @@ offset_left = 782.0
 offset_top = 11.0
 offset_right = 992.0
 offset_bottom = 116.0
+theme_override_fonts/normal_font = ExtResource("7_m4ofw")
 theme_override_font_sizes/normal_font_size = 70
 text = "x0"
 vertical_alignment = 1

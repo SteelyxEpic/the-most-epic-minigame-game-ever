@@ -17,6 +17,7 @@ offset_left = 22.0
 offset_top = 6.0
 offset_right = 262.0
 offset_bottom = 234.0
+pivot_offset = Vector2(119, 115)
 max_value = 360.0
 fill_mode = 4
 texture_under = ExtResource("2_d1mv6")
@@ -24,7 +25,9 @@ texture_progress = ExtResource("3_63st2")
 
 [node name="TextureRect" type="TextureRect" parent="TextureProgressBar" unique_id=414017242]
 layout_mode = 0
-offset_right = 240.0
-offset_bottom = 228.0
+offset_left = -5.0
+offset_top = -9.0
+offset_right = 235.0
+offset_bottom = 219.0
 pivot_offset = Vector2(124, 122)
 texture = ExtResource("4_qdis7")

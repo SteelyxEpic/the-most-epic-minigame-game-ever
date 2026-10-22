@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://dsun0wnk1t536" path="res://scenes/background.gd" id="2_t2xyu"]
 [ext_resource type="Texture2D" uid="uid://cug4fkj4ngxb7" path="res://arrow.png" id="4_8edr3"]
 [ext_resource type="Texture2D" uid="uid://bhau1ar3bomdc" path="res://mode.png" id="4_efpdb"]
+[ext_resource type="FontFile" uid="uid://cjae8gkiibuws" path="res://Firsttest-Regular.ttf" id="5_p58nc"]
 
 [sub_resource type="Animation" id="Animation_efpdb"]
 length = 0.001
@@ -102,9 +103,10 @@ mouse_filter = 2
 
 [node name="OptionButton" type="OptionButton" parent="." unique_id=1003066579]
 offset_left = 333.0
-offset_top = 203.0
+offset_top = 228.0
 offset_right = 857.0
-offset_bottom = 282.0
+offset_bottom = 307.0
+theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 50
 alignment = 1
 selected = 0
@@ -141,10 +143,11 @@ texture = ExtResource("4_8edr3")
 libraries/ = SubResource("AnimationLibrary_5pqyq")
 
 [node name="OptionButton2" type="OptionButton" parent="." unique_id=1925721793]
-offset_left = 410.0
-offset_top = 335.0
-offset_right = 771.0
-offset_bottom = 414.0
+offset_left = 406.0
+offset_top = 356.0
+offset_right = 767.0
+offset_bottom = 435.0
+theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 50
 alignment = 1
 selected = 0
@@ -159,10 +162,11 @@ popup/item_2/id = 2
 popup/item_2/disabled = true
 
 [node name="Button3" type="Button" parent="." unique_id=1269412452]
-offset_left = 456.0
-offset_top = 439.0
-offset_right = 719.0
-offset_bottom = 556.0
+offset_left = 455.0
+offset_top = 484.0
+offset_right = 718.0
+offset_bottom = 601.0
+theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 60
 text = "Ready!"
 

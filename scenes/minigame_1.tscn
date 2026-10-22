@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://db1r2mxqlomkq" path="res://scenes/minigame_1.gd" id="1_j1cg4"]
 [ext_resource type="Texture2D" uid="uid://cwv7f6f3ydia4" path="res://epicbg2.png" id="1_og05i"]
 [ext_resource type="AudioStream" uid="uid://d1jyvtr8ejeqf" path="res://liecio-collect-points-190037.mp3" id="2_xpvfh"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="6_j1cg4"]
 [ext_resource type="PackedScene" uid="uid://bmhflcrcuh5v3" path="res://Time.tscn" id="7_vc5od"]
 [ext_resource type="PackedScene" uid="uid://2557ooorteev" path="res://ship.tscn" id="8_xpvfh"]
 
@@ -51,6 +52,7 @@ offset_left = 19.0
 offset_top = 15.0
 offset_right = 440.0
 offset_bottom = 114.0
+theme_override_fonts/normal_font = ExtResource("6_j1cg4")
 theme_override_font_sizes/normal_font_size = 60
 text = "1 remaining
 "

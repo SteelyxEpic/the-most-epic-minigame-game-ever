@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cug4fkj4ngxb7" path="res://arrow.png" id="3_i6bex"]
 [ext_resource type="Texture2D" uid="uid://7obo83rent2p" path="res://spacebg.png" id="3_tuwxn"]
 [ext_resource type="PackedScene" uid="uid://bmhflcrcuh5v3" path="res://Time.tscn" id="5_7v0go"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="7_17cad"]
 [ext_resource type="AudioStream" uid="uid://qf17s3vy7ymw" path="res://beeps.mp3" id="8_tuwxn"]
 
 [node name="minigame_8" type="Node2D" unique_id=1716055912]
@@ -61,6 +62,7 @@ offset_left = 323.0
 offset_top = 539.0
 offset_right = 841.0
 offset_bottom = 652.0
+theme_override_fonts/normal_font = ExtResource("7_17cad")
 theme_override_font_sizes/normal_font_size = 80
 text = "NULL"
 horizontal_alignment = 1
@@ -75,6 +77,7 @@ offset_left = 932.0
 offset_top = 546.0
 offset_right = 1073.0
 offset_bottom = 623.0
+theme_override_fonts/font = ExtResource("7_17cad")
 theme_override_font_sizes/font_size = 50
 text = "CALL!"
 

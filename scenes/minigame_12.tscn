@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://8xdbs32v4kxj" path="res://scenes/hammer.gd" id="4_1vemx"]
 [ext_resource type="Texture2D" uid="uid://cx4u6wy1kqptm" path="res://line.png" id="4_kuivf"]
 [ext_resource type="Texture2D" uid="uid://7obo83rent2p" path="res://spacebg.png" id="5_1vemx"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="5_kuivf"]
 [ext_resource type="PackedScene" uid="uid://bmhflcrcuh5v3" path="res://Time.tscn" id="6_i6k1d"]
 
 [node name="minigame_12" type="Node2D" unique_id=1412291407]
@@ -32,6 +33,7 @@ offset_left = 394.0
 offset_top = 333.0
 offset_right = 764.0
 offset_bottom = 451.0
+theme_override_fonts/font = ExtResource("5_kuivf")
 theme_override_font_sizes/font_size = 80
 text = "Hammer!"
 

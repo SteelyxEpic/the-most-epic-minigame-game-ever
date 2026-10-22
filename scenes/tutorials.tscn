@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cpaql5uxopkbc" path="res://minigameimages/1.png" id="2_c7q6y"]
 [ext_resource type="Texture2D" uid="uid://calsghdgcn481" path="res://infbg.png" id="2_jdpn0"]
 [ext_resource type="Texture2D" uid="uid://7obo83rent2p" path="res://spacebg.png" id="3_3y2k0"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="5_3y2k0"]
 
 [node name="tutorials" type="Node2D" unique_id=1290899635]
 script = ExtResource("1_c7q6y")
@@ -37,6 +38,7 @@ offset_left = 39.0
 offset_top = 7.0
 offset_right = 1104.0
 offset_bottom = 98.0
+theme_override_fonts/normal_font = ExtResource("5_3y2k0")
 theme_override_font_sizes/normal_font_size = 60
 text = "TEST TITLE"
 horizontal_alignment = 1
@@ -47,6 +49,7 @@ offset_left = 684.0
 offset_top = 102.0
 offset_right = 1141.0
 offset_bottom = 322.0
+theme_override_fonts/normal_font = ExtResource("5_3y2k0")
 theme_override_font_sizes/normal_font_size = 30
 text = "TEST TITLE"
 
@@ -55,6 +58,7 @@ offset_left = 687.0
 offset_top = 382.0
 offset_right = 1129.0
 offset_bottom = 544.0
+theme_override_fonts/normal_font = ExtResource("5_3y2k0")
 theme_override_font_sizes/normal_font_size = 30
 text = "TEST TITLE"
 
@@ -63,6 +67,8 @@ offset_left = 683.0
 offset_top = 334.0
 offset_right = 1125.0
 offset_bottom = 385.0
+theme_override_fonts/normal_font = ExtResource("5_3y2k0")
+theme_override_fonts/bold_font = ExtResource("5_3y2k0")
 theme_override_font_sizes/normal_font_size = 30
 theme_override_font_sizes/bold_font_size = 30
 bbcode_enabled = true
@@ -75,14 +81,16 @@ offset_left = 33.0
 offset_top = 571.0
 offset_right = 127.0
 offset_bottom = 634.0
+theme_override_fonts/font = ExtResource("5_3y2k0")
 theme_override_font_sizes/font_size = 40
 text = "Prev"
 
 [node name="next" type="Button" parent="." unique_id=1221587144]
-offset_left = 1042.0
-offset_top = 575.0
-offset_right = 1136.0
-offset_bottom = 638.0
+offset_left = 1015.0
+offset_top = 581.0
+offset_right = 1142.0
+offset_bottom = 644.0
+theme_override_fonts/font = ExtResource("5_3y2k0")
 theme_override_font_sizes/font_size = 40
 text = "Next"
 
@@ -91,6 +99,7 @@ offset_left = 491.0
 offset_top = 571.0
 offset_right = 664.0
 offset_bottom = 634.0
+theme_override_fonts/font = ExtResource("5_3y2k0")
 theme_override_font_sizes/font_size = 40
 text = "Playtest"
 
@@ -99,6 +108,7 @@ offset_left = 13.0
 offset_top = 16.0
 offset_right = 186.0
 offset_bottom = 79.0
+theme_override_fonts/font = ExtResource("5_3y2k0")
 theme_override_font_sizes/font_size = 40
 text = "Return"
 
@@ -107,6 +117,7 @@ offset_left = 329.0
 offset_top = 576.0
 offset_right = 470.0
 offset_bottom = 626.0
+theme_override_fonts/font = ExtResource("5_3y2k0")
 theme_override_font_sizes/font_size = 30
 alignment = 1
 selected = 0

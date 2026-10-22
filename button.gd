@@ -5,11 +5,7 @@ extends Node2D
 @onready var traveller:Sprite2D = $Traveller
 @onready var travelleranim:AnimationPlayer = $Traveller/AnimationPlayer
 @onready var achieve:TextureButton = $acheivements
-@onready var achievebling:Sprite2D = $acheivements/Th
-@onready var achieveanim:AnimationPlayer = $acheivements/AnimationPlayer
 @onready var shop:TextureButton = $shop
-@onready var shopbling:Sprite2D = $shop/Th
-@onready var shopanim:AnimationPlayer = $shop/AnimationPlayer
 @onready var buttoncontainer: VBoxContainer = $VBoxContainer
 
 var current_tween: Tween
@@ -19,24 +15,24 @@ func _ready() -> void:
 	#Music.add_to_button(self)
 	$Button4.pressed.connect(func():
 		Transtition.trans("tutorials"))
-	achieveanim.play("thorpy")
-	achieve.pressed.connect(func():
-		Transtition.trans("achievements"))
-	achieve.mouse_entered.connect(func():
-		achieve.scale += Vector2(0.1, 0.1)
-		achievebling.show())
-	achieve.mouse_exited.connect(func():
-		achieve.scale -= Vector2(0.1, 0.1)
-		achievebling.hide())
-	shopanim.play("thorpy")
+	for i in [achieve, shop]:
+		i.find_child("AnimationPlayer").play("thorpy")
+		i.mouse_entered.connect(func():
+			i.scale += Vector2(0.1, 0.1)
+			i.find_child("Th").show())
+		i.mouse_exited.connect(func():
+			i.scale -= Vector2(0.1, 0.1)
+			i.find_child("Th").hide())
+		i.button_down.connect(func():
+			i.scale -= Vector2(0.05, 0.05)
+			)
+		i.button_up.connect(func():
+			i.scale += Vector2(0.05, 0.05)
+			)
 	shop.pressed.connect(func():
 		Transtition.trans("shop"))
-	shop.mouse_entered.connect(func():
-		shop.scale += Vector2(0.1, 0.1)
-		shopbling.show())
-	shop.mouse_exited.connect(func():
-		shop.scale -= Vector2(0.1, 0.1)
-		shopbling.hide())
+	achieve.pressed.connect(func():
+		Transtition.trans("achievements"))
 
 func delete():
 	Global.override()
@@ -90,3 +86,11 @@ func _on_button_3_mouse_exited() -> void:
 		play_tween.kill()
 	play_tween = create_tween()
 	play_tween.tween_property(traveller, "global_position:x", -260, 0.5)
+
+
+func rusure() -> void:
+	$rusure.show()
+
+
+func changedmymind() -> void:
+	$rusure.hide()
