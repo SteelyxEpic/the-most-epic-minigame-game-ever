@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c4hccm3rd5t2r" path="res://ore.png" id="1_law6f"]
 [ext_resource type="Script" uid="uid://bpwylr61u65s0" path="res://drag_and_drop.gd" id="2_u6fe1"]
+[ext_resource type="AudioStream" uid="uid://ci76hexem8epi" path="res://woosh.mp3" id="3_u6fe1"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
 radius = 390.28836
@@ -23,3 +24,7 @@ script = ExtResource("2_u6fe1")
 position = Vector2(513.1591, 253.87952)
 scale = Vector2(1, 0.57)
 shape = SubResource("CircleShape2D_4kxuq")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1393798565]
+stream = ExtResource("3_u6fe1")
+bus = &"SFX"

@@ -7,6 +7,7 @@ var initialtime : float
 var cont: bool = true
 var stop: bool = false
 var tween:Tween
+var temptween:Tween
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	Global.watch.connect(func():
@@ -22,8 +23,10 @@ func increase():
 		var temp = remap(time, 0, initialtime, 360, 0)
 		if temp > 270:
 			if not tween:
+				$AudioStreamPlayer2D.volume_db = 2
+				$AudioStreamPlayer2D.pitch_scale = 1.2
 				tween = create_tween()
-				var temptween:Tween = create_tween()
+				temptween = create_tween()
 				tween.set_loops()
 				temptween.set_loops()
 				temptween.tween_property(clock, "modulate", Color(1.0, 0.0, 0.0, 1.0), 0.4)
@@ -37,6 +40,13 @@ func increase():
 		
 	
 func Timer(start_time: float, require = false): # making a new function for timer countdown!
+	$AudioStreamPlayer2D.play()
+	if tween:
+		tween.stop()
+		temptween.stop()
+	clock.modulate = Color(1.0, 1.0, 1.0, 1.0)
+	$AudioStreamPlayer2D.volume_db = 1
+	$AudioStreamPlayer2D.pitch_scale = 1
 	TIMER.start()
 	stop = require
 	initialtime = start_time
@@ -44,4 +54,5 @@ func Timer(start_time: float, require = false): # making a new function for time
 	while time > 0 && !Transtition.transtitioning:
 		await get_tree().process_frame
 	TIMER.stop()
+	$AudioStreamPlayer2D.stop()
 	return

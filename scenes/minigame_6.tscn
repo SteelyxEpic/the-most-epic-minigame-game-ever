@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://cx4u6wy1kqptm" path="res://line.png" id="4_fmbmj"]
 [ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="4_v57x5"]
 [ext_resource type="PackedScene" uid="uid://bmhflcrcuh5v3" path="res://Time.tscn" id="5_v57x5"]
+[ext_resource type="AudioStream" uid="uid://culynpe21n3ta" path="res://oooo.mp3" id="9_v57x5"]
 
 [node name="minigame_6" type="Node2D" unique_id=1493191601]
 script = ExtResource("1_brg8y")
@@ -61,5 +62,11 @@ texture = ExtResource("4_eouyj")
 [node name="Time" parent="." unique_id=463451459 instance=ExtResource("5_v57x5")]
 position = Vector2(942, 17.999994)
 scale = Vector2(0.73, 0.73)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=492926257]
+stream = ExtResource("9_v57x5")
+volume_db = 14.0
+bus = &"SFX"
+parameters/looping = true
 
 [connection signal="pressed" from="Button" to="." method="check"]

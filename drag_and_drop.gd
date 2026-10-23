@@ -15,6 +15,7 @@ func _process(delta: float) -> void:
 	
 func shape_entered(area: Area2D):
 	if player_area == area:
+		$AudioStreamPlayer2D.play()
 		hide()
 		if rock:
 			if !Transtition.transtitioning:

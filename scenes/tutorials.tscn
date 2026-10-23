@@ -34,12 +34,12 @@ scale = Vector2(0.57056594, 0.6260146)
 texture = ExtResource("2_c7q6y")
 
 [node name="title" type="RichTextLabel" parent="." unique_id=1606762936]
-offset_left = 39.0
+offset_left = 204.0
 offset_top = 7.0
-offset_right = 1104.0
+offset_right = 905.0
 offset_bottom = 98.0
 theme_override_fonts/normal_font = ExtResource("5_3y2k0")
-theme_override_font_sizes/normal_font_size = 60
+theme_override_font_sizes/normal_font_size = 40
 text = "TEST TITLE"
 horizontal_alignment = 1
 vertical_alignment = 1

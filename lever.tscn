@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dpblucvwg26c5" path="res://lever.gd" id="1_7uavd"]
 [ext_resource type="Texture2D" uid="uid://bn0vskwwdw7gp" path="res://leverbase.png" id="2_soi7j"]
 [ext_resource type="Texture2D" uid="uid://b8roil0mkl2b3" path="res://lever.png" id="3_1kj1s"]
+[ext_resource type="AudioStream" uid="uid://bucrg0hc2wdfi" path="res://swiotch.mp3" id="4_soi7j"]
 
 [node name="lever" type="Node2D" unique_id=429032968]
 script = ExtResource("1_7uavd")
@@ -18,3 +19,7 @@ offset_right = 303.0
 offset_bottom = 475.0
 pivot_offset = Vector2(129, 176)
 texture_normal = ExtResource("3_1kj1s")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1908496797]
+stream = ExtResource("4_soi7j")
+bus = &"SFX"

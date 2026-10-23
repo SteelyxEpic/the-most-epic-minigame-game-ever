@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://dsun0wnk1t536" path="res://scenes/background.gd" id="2_t2xyu"]
 [ext_resource type="Texture2D" uid="uid://cug4fkj4ngxb7" path="res://arrow.png" id="4_8edr3"]
 [ext_resource type="Texture2D" uid="uid://bhau1ar3bomdc" path="res://mode.png" id="4_efpdb"]
-[ext_resource type="FontFile" uid="uid://cjae8gkiibuws" path="res://Firsttest-Regular.ttf" id="5_p58nc"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="5_p58nc"]
 
 [sub_resource type="Animation" id="Animation_efpdb"]
 length = 0.001
@@ -169,6 +169,15 @@ offset_bottom = 601.0
 theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 60
 text = "Ready!"
+
+[node name="Button" type="Button" parent="." unique_id=819999015]
+offset_left = 21.0
+offset_top = 569.0
+offset_right = 172.0
+offset_bottom = 627.0
+theme_override_fonts/font = ExtResource("5_p58nc")
+theme_override_font_sizes/font_size = 50
+text = "Back"
 
 [connection signal="item_selected" from="OptionButton" to="." method="_on_option_button_item_selected"]
 [connection signal="item_selected" from="OptionButton2" to="." method="_on_option_button_2_item_selected"]

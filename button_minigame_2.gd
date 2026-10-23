@@ -29,3 +29,4 @@ func _on_pressed() -> void:
 		parent.buttons_pressed += 1
 		parent.spawn_button()
 		print(parent.buttons_pressed)
+		$"../AudioStreamPlayer2D".play()

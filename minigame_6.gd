@@ -49,7 +49,15 @@ func changeit():
 		else:
 			value.scale.x += index * step
 		VALUE = remap(value.scale.x, 0, 0.4, 0, 150)
+func _process(delta: float) -> void:
 	
+	if round(value.scale.x * 1000) != 0:
+		if not $AudioStreamPlayer2D.playing:
+			$AudioStreamPlayer2D.play()
+		$AudioStreamPlayer2D.pitch_scale = remap(value.scale.x, 0, 0.4, 1, 1.2)
+		$AudioStreamPlayer2D.volume_db = remap(value.scale.x, 0, 0.4, 0, 14.0)
+	else:
+		$AudioStreamPlayer2D.stop()
 func change(amount):
 	if !Transtition.transtitioning:
 		amount /= 180
@@ -66,6 +74,7 @@ func check():
 	if VALUE > range and VALUE < range + 30 - Global.minigames_done:
 		if !Transtition.transtitioning:
 			if minigametwelve:
+				$clank.play()
 				amounted -= 1
 				rangechange()
 				themed_timer.time = 5.0 / Global.speed

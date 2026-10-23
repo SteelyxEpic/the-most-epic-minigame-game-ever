@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://bpan76n4fvwke" path="res://minigame13/alienmouth1.png" id="8_1nqe6"]
 [ext_resource type="Texture2D" uid="uid://c5uqgantq26nd" path="res://minigame13/arrow.png" id="8_f6bbu"]
 [ext_resource type="Texture2D" uid="uid://dkldoso40kijd" path="res://minigame13/arrowhover.png" id="10_i2c83"]
+[ext_resource type="AudioStream" uid="uid://bucrg0hc2wdfi" path="res://swiotch.mp3" id="11_1nqe6"]
 
 [node name="minigame_13" type="Node2D" unique_id=970532914]
 script = ExtResource("1_1wew1")
@@ -134,3 +135,6 @@ offset_bottom = 743.0
 scale = Vector2(-0.476, 0.435)
 texture_normal = ExtResource("8_f6bbu")
 texture_hover = ExtResource("10_i2c83")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1078453996]
+stream = ExtResource("11_1nqe6")

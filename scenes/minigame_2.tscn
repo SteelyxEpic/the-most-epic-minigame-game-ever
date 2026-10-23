@@ -4,6 +4,23 @@
 [ext_resource type="Texture2D" uid="uid://cwv7f6f3ydia4" path="res://epicbg2.png" id="1_xdwh2"]
 [ext_resource type="PackedScene" uid="uid://bmhflcrcuh5v3" path="res://Time.tscn" id="4_c3ytc"]
 [ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="4_ksu6r"]
+[ext_resource type="AudioStream" uid="uid://crkd0hrmn4joq" path="res://7.mp3" id="5_my5wa"]
+[ext_resource type="AudioStream" uid="uid://df646wg0unx4o" path="res://1.mp3" id="6_r0kah"]
+[ext_resource type="AudioStream" uid="uid://cxhj4mwaj37mp" path="res://2.mp3" id="7_q3ivc"]
+[ext_resource type="AudioStream" uid="uid://d2f5deq168lkk" path="res://3.mp3" id="8_srbim"]
+[ext_resource type="AudioStream" uid="uid://djqfivej0luyd" path="res://4.mp3" id="9_6kqj5"]
+[ext_resource type="AudioStream" uid="uid://b0xcmbnvwhc30" path="res://5.mp3" id="10_xkm0r"]
+[ext_resource type="AudioStream" uid="uid://catts2adqb57x" path="res://6.mp3" id="11_otdci"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_4kxuq"]
+streams_count = 7
+stream_0/stream = ExtResource("5_my5wa")
+stream_1/stream = ExtResource("6_r0kah")
+stream_2/stream = ExtResource("7_q3ivc")
+stream_3/stream = ExtResource("8_srbim")
+stream_4/stream = ExtResource("9_6kqj5")
+stream_5/stream = ExtResource("10_xkm0r")
+stream_6/stream = ExtResource("11_otdci")
 
 [node name="minigame_2" type="Node2D" unique_id=965648871]
 script = ExtResource("1_dqa6p")
@@ -30,3 +47,7 @@ theme_override_font_sizes/normal_font_size = 43
 text = "0 remaining"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=49954961]
+stream = SubResource("AudioStreamRandomizer_4kxuq")
+bus = &"SFX"

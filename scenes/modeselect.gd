@@ -9,6 +9,8 @@ var diffbackgrounds: Dictionary = {"Normal": null, "Hard": load("res://hard.png"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	$Button.pressed.connect(func():
+		Transtition.trans("title_screen"))
 	Global.difficulty = "Normal"
 	Global.gamemode = "ori"
 	arrowanim.play("arrows")

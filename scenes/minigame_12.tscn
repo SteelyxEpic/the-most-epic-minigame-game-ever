@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://7obo83rent2p" path="res://spacebg.png" id="5_1vemx"]
 [ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="5_kuivf"]
 [ext_resource type="PackedScene" uid="uid://bmhflcrcuh5v3" path="res://Time.tscn" id="6_i6k1d"]
+[ext_resource type="AudioStream" uid="uid://cbmc3ef1mt054" path="res://hammer.mp3" id="10_1vemx"]
+[ext_resource type="AudioStream" uid="uid://culynpe21n3ta" path="res://oooo.mp3" id="11_i6k1d"]
 
 [node name="minigame_12" type="Node2D" unique_id=1412291407]
 script = ExtResource("1_15j3s")
@@ -70,6 +72,17 @@ scale = Vector2(0.73, 0.73)
 [node name="Timer" type="Timer" parent="." unique_id=1279704948]
 wait_time = 0.05
 autostart = true
+
+[node name="clank" type="AudioStreamPlayer2D" parent="." unique_id=1750350529]
+stream = ExtResource("10_1vemx")
+volume_db = 13.0
+bus = &"SFX"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1202725383]
+stream = ExtResource("11_i6k1d")
+volume_db = 14.0
+bus = &"SFX"
+parameters/looping = true
 
 [connection signal="pressed" from="Button" to="." method="check"]
 [connection signal="timeout" from="Timer" to="." method="changeit"]

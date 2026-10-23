@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dbm2ld5j0px1m" path="res://asteriods.gd" id="1_4iq8k"]
 [ext_resource type="Texture2D" uid="uid://p3xolig020kk" path="res://asteroid.png" id="1_djvqc"]
 [ext_resource type="Texture2D" uid="uid://dvq4r2e1xm2ul" path="res://trail.png" id="2_4iq8k"]
+[ext_resource type="AudioStream" uid="uid://c58eouua8gr0l" path="res://bolder.mp3" id="4_uapob"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4kxuq"]
 
@@ -127,3 +128,11 @@ shape = SubResource("CircleShape2D_4kxuq")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=473261902]
 root_node = NodePath("../Asteroid")
 libraries/ = SubResource("AnimationLibrary_f6js5")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=541401831]
+stream = ExtResource("4_uapob")
+volume_db = -24.89
+pitch_scale = 0.65
+autoplay = true
+bus = &"SFX"
+parameters/looping = true
