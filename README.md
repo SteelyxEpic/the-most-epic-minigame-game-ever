@@ -1,57 +1,40 @@
-A new warioware game appears!
+# The Most Epic Minigame Game Ever
 
-So far there's only 12 minigames(4 are for the prologue of the game whereas the 5th to 10th ones are for the stranded version and the remaining are for the refined version):
-Catch the planets:
-On the loose! Planets have been seen, your goal is to catch the planets and gain whatever information you can take from them
+A new WarioWare-style game appears! You are a traveller stranded in space, and you survive by getting through a stream of short, timed minigames. Each round gets a little faster. Lose all your lives and it's over.
 
-Bounty hunters aboard!:
-Aliens are hunting the same thing as you! Better watch out for them, if not they might just leave you in the dust!
+Built with Godot 4.7 (GDScript).
 
-Dodging Asteroids:
-Asteroids inbound! Use your incredible maneuvering skills and fly between the flaming hunk of solid rock without crashing!
+## How to play
 
-Sequence reset:
-Your ship needs recalibration! Remember the sequence and test your memory because if you don't your journey might just end there
+- Every round shows the next minigame, then you have a few seconds to finish it.
+- Win and you move on. Lose and you lose a heart.
+- The game speeds up by a little after every round.
+- You earn coins as you play (1 per round, plus any you pick up). Spend them in the shop on powerups.
+- Controls: all minigames use the mouse, WASD or arrow keys, or the space bar.
 
-Lever fixer:
-Your ship has broken down from the crash! Quick flip your lever controls to get it back running! You better have the code ready!
+## Minigames
 
-Fuel Gauge Fanatic:
-The urge to refuel! Refuel your tank to the correct amount because if not.....Uhm no clue! (whispers "maybe it'll explode or something :p")
+There are 15 minigames. The first four make up the prologue, the 5th to 10th are for the stranded version, the 11th and 12th are for the refined version, and the last three are for the hideout.
 
-Here to Earth, are you there?!:
-Rotate your antenna to the Earth's direction and send help signals, maybe someone will hear you!
+1. **Catch the Planets:** On the loose! Planets have been seen. Catch them and gain whatever information you can take from them.
+2. **Bounty Hunters Aboard!:** Aliens are hunting the same thing as you. Tap them all before time runs out, or they might leave you in the dust.
+3. **Dodging Asteroids:** Asteroids inbound! Use your incredible maneuvering skills and fly between the flaming hunks of rock without crashing.
+4. **Sequence Reset:** Your ship needs recalibration! Watch the sequence, then repeat it in the correct order.
+5. **Lever Fixer:** Your ship broke down in the crash! Flip the levers to match the code and get it running again.
+6. **Fuel Gauge Fanatic:** Running low on fuel! Use the lever to refill the tank to the marker. If you don't... uhm, no clue! (whispers "maybe it'll explode or something :p")
+7. **Meteor Shower:** A meteor shower is coming! Move out of the way and dodge the meteors.
+8. **Here to Earth, Are You There?!:** Rotate your antenna toward Earth and send a distress signal. Maybe someone will hear you!
+9. **Earth Found!:** The satellite is moving on its own! Find Earth in the scanner's light and press the stop button quickly.
+10. **Lights Out!:** The lights are off. Find the switch and turn them back on!
+11. **Ore Sorting, More Smelting!:** Put the ore in and leave the stone out. Miss any ore and you lose the profits.
+12. **Hammer-Crazed Madness!:** Charge your hammer and release at the right power. Too much and you shatter the ore, too little and... well, nothing happens.
+13. **Distress Disguise!:** The aliens are after you! Change your alien's look to match the alien in the box at the top left.
+14. **Wires Galore!:** The wires got disconnected! Match each wire on the left to the one with the same colour on the right.
+15. **Weave It Out!:** The aliens spotted you! Dodge their attacks and reach a safe zone before time runs out.
 
-Earth Found!:
-The satelite's moving on its own! Find where Earth is from the light and press the force stop button quickly!
+The in-game tutorial screen shows each minigame's description and how to play it, and lets you test it on any difficulty. The text for it lives in `minigames.json`.
 
-Meteor shower:
-Oh no! A meteor shower's coming! Quick dodge them now!
+## Credits
 
-Lights out!:
-The lights are off, find the switch and back on the lights!!
-
-Ore sorting, more smelting!:
-Put the ore in and leave the stone out! Make sure to put all the ores in or else you might lose the profits!
-
-Hammer crazed madness!:
-Smash into the ore at the right power! Too much power and you might shatter it and too little....well you know what happens when there's too little (nothing~)
-
-Distress Disguise!:
-The aliens are after you! Quick! Make a disguise now!
-
-Wires Galore!:
-Oh no, the wires got disconnected! Quick! Fix them now!
-
-Weave It Out!:
-The aliens spotted you! Hurry! Dodge their attacks!
-
-Controls:
-All minigames will use either your mouse, arrow keys or space bar
-
-Credits:
-	Musics:
-	Funk & Breakbeat byAlex Guz from Pixabay
-	
-	sfx:
-	Sound Effect by moodmode from Pixabay
+- Music: *Funk & Breakbeat* by Alex Guz, from Pixabay
+- Sound effects: moodmode, from Pixabay

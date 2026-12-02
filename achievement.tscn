@@ -1,11 +1,12 @@
 [gd_scene format=3 uid="uid://dsw7o4fa8t44q"]
 
 [ext_resource type="Texture2D" uid="uid://cckre737h6dkb" path="res://achiece.png" id="1_1thjv"]
-[ext_resource type="FontFile" uid="uid://cjae8gkiibuws" path="res://Firsttest-Regular.ttf" id="2_by1ap"]
+[ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="2_by1ap"]
 
 [node name="Achievement" type="Node2D" unique_id=1695346173]
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=2112424691]
+self_modulate = Color(1, 1, 1, 0.49411765)
 offset_left = -26.0
 offset_top = -46.0
 offset_right = 1108.0

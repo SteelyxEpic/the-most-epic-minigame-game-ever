@@ -9,14 +9,10 @@ var bad = load("res://planetbad.png") as Texture2D
 var main:Node2D
 
 func _ready() -> void:
-	if Global.difficulty == "Hell":
-		if randf() > 0.5:
-			main.needed -= 1
-			$Planet.texture = bad
-	elif Global.difficulty == "Hard":
-		if randf() > 0.75:
-			main.needed -= 1
-			$Planet.texture = bad
+	# chance that this planet is a bad one: none on Normal
+	if randf() < Global.by_difficulty(0.0, 0.25, 0.5):
+		main.needed -= 1
+		$Planet.texture = bad
 	
 
 		

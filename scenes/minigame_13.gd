@@ -58,7 +58,7 @@ func _ready() -> void:
 		find_child("TextureButton" + str(i + 1)).hide()
 	while Transtition.transtitioning:
 		await get_tree().process_frame
-	if Global.difficulty == "Hell" or Global.difficulty == "Hard":
+	if Global.difficulty >= Global.Difficulty.HARD:
 		await themed_timer.Timer(2.0 / Global.speed) #accessing a function from this node
 		$Match.modulate = Color(0.0, 0.0, 0.0, 1.0)
 	

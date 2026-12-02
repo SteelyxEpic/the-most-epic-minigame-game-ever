@@ -51,7 +51,7 @@ func move():
 			if !sound.finished.get_connections():
 				sound.finished.connect(play)
 		text.text = "Earth"
-	elif (int(radar.rotation_degrees) % 360 > range + fakerange - 55/2 and int(radar.rotation_degrees) % 360 < range + fakerange + 55/2) and (Global.difficulty == "Hell" or Global.difficulty == "Hard"):
+	elif (int(radar.rotation_degrees) % 360 > range + fakerange - 55/2 and int(radar.rotation_degrees) % 360 < range + fakerange + 55/2) and Global.difficulty >= Global.Difficulty.HARD:
 		if minigameeight:
 			if !text.text == "Mars":
 				play()

@@ -21,7 +21,7 @@ scale = Vector2(1.0238096, 1.0244055)
 texture = ExtResource("2_0js1j")
 
 [node name="mechanical_lever" parent="." unique_id=1423467627 instance=ExtResource("2_fmbmj")]
-position = Vector2(221, 309)
+position = Vector2(237, 319)
 scale = Vector2(2, 2)
 
 [node name="Button" type="Button" parent="." unique_id=1317314428]

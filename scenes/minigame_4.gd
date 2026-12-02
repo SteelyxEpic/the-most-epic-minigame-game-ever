@@ -13,10 +13,7 @@ var pressneeded:int = 1
 var timer_end = false # boolean (true or false) stating whether the timer ended
 
 func _ready() -> void:
-	if Global.difficulty == "Hell":
-		pressneeded = 3
-	elif Global.difficulty == "Hard":
-		pressneeded = 2
+	pressneeded = Global.by_difficulty(1, 2, 3)
 	while Transtition.transtitioning:
 		await get_tree().process_frame
 	Global.minigame4.connect(click)

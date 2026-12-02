@@ -7,7 +7,7 @@ extends Node2D
 @onready var particles:CPUParticles2D = $CPUParticles2D
 @onready var broken:Texture2D = load("res://broken.png") as Texture2D
 @onready var bg: TextureRect = $bg
-@onready var coin: Node2D = $coin
+@onready var coin: HBoxContainer = $coin
 @onready var slide: TextureRect = $slide
 
 
@@ -34,7 +34,7 @@ func _ready() -> void:
 		var range: Vector2 = Global.levels[Global.gamemode]
 		next = randi_range(range.x, range.y)
 	
-	$mini.text = (Global.minigamesinfo[next - 1]["name"])
+	$Level2/mini.text = (Global.minigamesinfo[next - 1]["name"])
 	while Transtition.transtitioning:
 		await get_tree().process_frame
 	Global.heart.connect(func():

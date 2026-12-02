@@ -15,7 +15,7 @@ func _ready() -> void:
 	collected.connect(_on_planets_collected)
 	collectedbad.connect(_on_planets_collectedbad)
 	needed = randi_range(3, 3 + Global.minigames_done/2)
-	needed = round(needed * (2 if Global.difficulty == "Hell" else (1.5 if Global.difficulty == "Hard" else 1)))
+	needed = round(needed * Global.by_difficulty(1, 1.5, 2))
 	$remainder.text = str(needed) + " remaining"
 	for i in range(needed):
 		var instance = planets.instantiate()

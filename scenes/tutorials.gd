@@ -33,5 +33,5 @@ func datachange():
 func test():
 	Global.test = true
 	Global.speed = 1
-	Global.difficulty = $OptionButton2.text
+	Global.difficulty = $OptionButton2.selected as Global.Difficulty
 	Transtition.trans("minigame_" + str(index + 1))

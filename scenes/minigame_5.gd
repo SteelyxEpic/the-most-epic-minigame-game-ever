@@ -13,7 +13,7 @@ func _ready() -> void:
 	Global.minigame5.connect(change)
 	answer = ""
 	for i in range(4):
-		answer += str(randi_range(0, 2 if Global.difficulty == "Hard" or Global.difficulty == "Hell" else 1))
+		answer += str(randi_range(0, 2 if Global.difficulty >= Global.Difficulty.HARD else 1))
 	code.text = "The code is:\n" + answer
 	await themed_timer.Timer(5.0 / Global.speed)
 	#after this is compeleted...
@@ -24,7 +24,7 @@ func _ready() -> void:
 		Transtition.trans("level_scene")
 
 func change(index: int, state: int):
-	if Global.difficulty == "Hard" or Global.difficulty == "Hell":
+	if Global.difficulty >= Global.Difficulty.HARD:
 		their[index] = str(state)
 	else:
 		their[index] = str(state/2)

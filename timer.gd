@@ -20,6 +20,7 @@ func _ready() -> void:
 func increase():
 	if cont:
 		time -= 0.1
+		
 		var temp = remap(time, 0, initialtime, 360, 0)
 		if temp > 270:
 			if not tween:

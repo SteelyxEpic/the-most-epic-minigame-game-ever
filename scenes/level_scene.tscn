@@ -77,22 +77,27 @@ scale_amount_min = 2.0
 scale_amount_max = 5.0
 color = Color(0.5602599, 0.18797854, 0.08967657, 1)
 
-[node name="next" type="RichTextLabel" parent="." unique_id=655938926]
-offset_left = 76.0
-offset_top = 419.0
-offset_right = 379.0
-offset_bottom = 529.0
+[node name="Level2" type="HBoxContainer" parent="." unique_id=283571368]
+offset_left = 120.0
+offset_top = 376.0
+offset_right = 1119.0
+offset_bottom = 571.0
+mouse_filter = 2
+theme_override_constants/separation = 1
+
+[node name="next" type="RichTextLabel" parent="Level2" unique_id=655938926]
+layout_mode = 2
 theme_override_fonts/normal_font = ExtResource("5_0jxn2")
 theme_override_font_sizes/normal_font_size = 60
 text = "Up next:"
+fit_content = true
+autowrap_mode = 0
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="mini" type="RichTextLabel" parent="." unique_id=1754201180]
-offset_left = 368.0
-offset_top = 419.0
-offset_right = 1123.0
-offset_bottom = 529.0
+[node name="mini" type="RichTextLabel" parent="Level2" unique_id=1754201180]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_fonts/normal_font = ExtResource("5_0jxn2")
 theme_override_font_sizes/normal_font_size = 60
 text = "[rowsed]"
@@ -136,20 +141,31 @@ offset_bottom = 1084.0
 scale = Vector2(0.4, 0.085)
 texture = ExtResource("8_1lj4f")
 
-[node name="coin" type="Node2D" parent="." unique_id=500974915]
+[node name="coin" type="HBoxContainer" parent="." unique_id=500974915]
+offset_left = 1120.0
+offset_top = 9.0
+offset_right = 1121.0
+offset_bottom = 122.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_constants/separation = 10
 
-[node name="Coins" type="Sprite2D" parent="coin" unique_id=772456086]
-position = Vector2(722.00006, 66)
-scale = Vector2(0.49583334, 0.49999997)
+[node name="Coins" type="TextureRect" parent="coin" unique_id=772456086]
+custom_minimum_size = Vector2(119, 113)
+layout_mode = 2
+mouse_filter = 2
 texture = ExtResource("9_1lj4f")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="RichTextLabel" type="RichTextLabel" parent="coin" unique_id=971674377]
-offset_left = 782.0
-offset_top = 11.0
-offset_right = 1121.0
-offset_bottom = 116.0
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
 theme_override_fonts/normal_font = ExtResource("5_0jxn2")
 theme_override_font_sizes/normal_font_size = 70
 text = "x0"
+fit_content = true
+autowrap_mode = 0
 vertical_alignment = 1
 justification_flags = 161

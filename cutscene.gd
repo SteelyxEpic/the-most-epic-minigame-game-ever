@@ -12,12 +12,13 @@ func _ready() -> void:
 	Powerups.find_child("canvas").hide()
 	if win:
 		var index = Global.backgrounds.keys().find(Global.gamemode) + 1
-		if Global.data["Difficulty"].count(index) == 1:
-			if Global.difficulty == "Hard":
-				Global.data["Difficulty"].append(index)
+		var unlocked := Global.max_unlocked_difficulty(index)
+		if unlocked == Global.Difficulty.HARD:
+			if Global.difficulty == Global.Difficulty.HARD:
+				Global.unlock_next_difficulty(index)
 				Acheivements.alerts.append("New difficulty: Hell mode Unlocked")
-		elif Global.data["Difficulty"].count(index) == 0:
-			Global.data["Difficulty"].append(index)
+		elif unlocked == Global.Difficulty.NORMAL:
+			Global.unlock_next_difficulty(index)
 			Acheivements.alerts.append("New difficulty: Hard mode Unlocked")
 	$Button.pressed.connect(func():
 		Transtition.trans("title_screen"))
