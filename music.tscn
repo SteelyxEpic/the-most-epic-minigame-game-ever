@@ -11,7 +11,7 @@ script = ExtResource("1_5vxup")
 stream = ExtResource("2_w5q55")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=683329420]
+[node name="music" type="AudioStreamPlayer2D" parent="." unique_id=683329420]
 stream = ExtResource("1_3h6ak")
 volume_db = -20.0
 autoplay = true

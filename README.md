@@ -36,5 +36,5 @@ The in-game tutorial screen shows each minigame's description and how to play it
 
 ## Credits
 
-- Music: *Funk & Breakbeat* by Alex Guz, from Pixabay
+- Music: *Funk & Breakbeat* by Alex Guz, from Pixabay, LoFi - LoFi Music_35Sec by prettyjohn1 from Pixabay
 - Sound effects: moodmode, from Pixabay

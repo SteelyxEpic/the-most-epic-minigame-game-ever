@@ -14,9 +14,8 @@ func _ready() -> void:
 	
 	while Transtition.transtitioning:
 		await get_tree().process_frame
-	var rng = RandomNumberGenerator.new()
-	rng.randomize()
-	numberbuttons = rng.randi_range(5, 5 + Global.minigames_done/2)
+	@warning_ignore("integer_division")
+	numberbuttons = randi_range(5, 5 + Global.minigames_done/2)
 	spawn_button()
 	await themed_timer.Timer(7.0 / Global.speed)
 	if !Transtition.transtitioning:

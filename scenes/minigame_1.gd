@@ -14,6 +14,7 @@ var timer_end = false # boolean (true or false) stating whether the timer ended
 func _ready() -> void:
 	collected.connect(_on_planets_collected)
 	collectedbad.connect(_on_planets_collectedbad)
+	@warning_ignore("integer_division")
 	needed = randi_range(3, 3 + Global.minigames_done/2)
 	needed = round(needed * Global.by_difficulty(1, 1.5, 2))
 	$remainder.text = str(needed) + " remaining"
@@ -22,7 +23,6 @@ func _ready() -> void:
 		instance.name = str(i)
 		instance.main = self
 		add_child(instance)
-		instance.position = Vector2(randf_range(0, get_viewport_rect().size.x/6.3)*4, randf_range(0, get_viewport_rect().size.y/6.3)*4)
 	while Transtition.transtitioning:
 		await get_tree().process_frame
 	await themed_timer.Timer(10.0 / Global.speed) #accessing a function from this node
@@ -43,7 +43,7 @@ func _on_planets_collected() -> void:
 	
 	sound.play()
 	sound.pitch_scale += 0.25
-	garlic_collected = garlic_collected +1
+	garlic_collected = garlic_collected + 1
 	$remainder.text = str(needed - garlic_collected) + " remaining"
 	if garlic_collected == needed: # the double equals is just an argument asking if it's the same, with "=" it'll give an error
 			themed_timer.cont = false

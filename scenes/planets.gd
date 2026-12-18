@@ -9,7 +9,7 @@ var bad = load("res://planetbad.png") as Texture2D
 var main:Node2D
 
 func _ready() -> void:
-	# chance that this planet is a bad one: none on Normal
+	position = Vector2(randf_range(0, get_viewport_rect().size.x/6.3)*4, randf_range(0, get_viewport_rect().size.y/6.3)*4)
 	if randf() < Global.by_difficulty(0.0, 0.25, 0.5):
 		main.needed -= 1
 		$Planet.texture = bad

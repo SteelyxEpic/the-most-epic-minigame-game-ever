@@ -14,7 +14,6 @@ func _ready() -> void:
 		await get_tree().process_frame
 	summon()
 	await time.Timer(5.0 * Global.speed * Global.by_difficulty(1, 1.5, 2), true)
-	#after this is completed...
 	timer_end = true 
 	
 	Transtition.trans("level_scene")

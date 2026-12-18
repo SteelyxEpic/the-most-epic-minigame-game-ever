@@ -10,7 +10,10 @@
 [ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="7_tklts"]
 [ext_resource type="Texture2D" uid="uid://miemqrqgtn2v" path="res://th.png" id="8_cs5ya"]
 [ext_resource type="Texture2D" uid="uid://cymhsxcxbxtb0" path="res://shop.png" id="9_mykxm"]
+[ext_resource type="Texture2D" uid="uid://bs15xa5agho7i" path="res://controller.png" id="11_mynnq"]
 [ext_resource type="Texture2D" uid="uid://w16xs458pf6m" path="res://awesomebg2.png" id="11_u26n3"]
+[ext_resource type="Texture2D" uid="uid://pqpnq2hnq2xp" path="res://gears.png" id="12_e8tpv"]
+[ext_resource type="Texture2D" uid="uid://cndyrgde7p28y" path="res://x.png" id="13_4qe4i"]
 
 [sub_resource type="Animation" id="Animation_u26n3"]
 length = 0.001
@@ -275,6 +278,7 @@ texture = ExtResource("5_e54dn")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Traveller" unique_id=1535437021]
 libraries/ = SubResource("AnimationLibrary_u26n3")
+autoplay = &"hover"
 
 [node name="Gear" type="Sprite2D" parent="." unique_id=2021045265]
 position = Vector2(1332, 447)
@@ -282,37 +286,48 @@ texture = ExtResource("5_dc4i4")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Gear" unique_id=145485099]
 libraries/ = SubResource("AnimationLibrary_mykxm")
+autoplay = &"gearspin"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1011763488]
-offset_left = 380.0
-offset_top = 275.0
-offset_right = 776.0
-offset_bottom = 610.0
-theme_override_constants/separation = 30
+offset_left = 365.0
+offset_top = 276.0
+offset_right = 828.0
+offset_bottom = 616.0
+theme_override_constants/separation = 20
 
 [node name="Button3" type="Button" parent="VBoxContainer" unique_id=1599450657]
+custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 60
 text = "Play!"
+icon = ExtResource("11_mynnq")
+expand_icon = true
 
 [node name="Button2" type="Button" parent="VBoxContainer" unique_id=339284271]
+custom_minimum_size = Vector2(200, 100)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 60
 text = "Settings"
+icon = ExtResource("12_e8tpv")
+expand_icon = true
 
 [node name="Button" type="Button" parent="VBoxContainer" unique_id=2097902920]
+custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 60
 text = "Quit ;-;"
+icon = ExtResource("13_4qe4i")
+expand_icon = true
 
 [node name="delete" type="Button" parent="." unique_id=1669454440]
-offset_left = 976.0
-offset_top = 598.0
-offset_right = 1141.0
-offset_bottom = 634.0
+custom_minimum_size = Vector2(50, 50)
+offset_left = 974.0
+offset_top = 587.0
+offset_right = 1139.0
+offset_bottom = 637.0
 theme_override_fonts/font = ExtResource("7_tklts")
 theme_override_font_sizes/font_size = 20
 text = "Delete save"

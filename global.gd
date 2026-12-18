@@ -44,12 +44,9 @@ func _ready() -> void:
 	minigamesinfo = json.data
 
 func _notification(what: int) -> void:
-	# Counters (coins, achievements) only live in memory between saves, so
-	# flush them when the window is closed.
 	if what == NOTIFICATION_WM_CLOSE_REQUEST and not data.is_empty():
 		save()
 
-# ---------------------------------------------------------------- difficulty
 
 func set_difficulty(value: Difficulty) -> void:
 	if not Difficulty.values().has(value):
@@ -64,7 +61,6 @@ func set_difficulty(value: Difficulty) -> void:
 func difficulty_name(value: Difficulty = difficulty) -> String:
 	return DIFFICULTY_NAMES.get(value, "Normal")
 
-## Picks a value for the active difficulty, e.g. by_difficulty(1, 1.5, 2).
 func by_difficulty(normal, hard, hell):
 	match difficulty:
 		Difficulty.HARD:
@@ -74,9 +70,6 @@ func by_difficulty(normal, hard, hell):
 		_:
 			return normal
 
-## Highest difficulty unlocked for a gamemode. mode_number is 1-based, the
-## same index used by the "Gamemodes" list. Each unlock adds one entry of the
-## mode number to data["Difficulty"] (1 entry = Hard, 2 entries = Hell).
 func max_unlocked_difficulty(mode_number: int) -> Difficulty:
 	var unlocked: int = clampi(data["Difficulty"].count(mode_number), Difficulty.NORMAL, Difficulty.HELL)
 	return unlocked as Difficulty
@@ -87,10 +80,8 @@ func unlock_next_difficulty(mode_number: int) -> void:
 	data["Difficulty"].append(mode_number)
 	save()
 
-# ----------------------------------------------------------------- save data
 
 func get_default_data() -> Dictionary:
-	# Returns a new dictionary on every call so edits never leak into the defaults.
 	return {
 		"version": SAVE_VERSION,
 		"Gamemodes": [1],
@@ -115,7 +106,6 @@ func override() -> void:
 	save()
 
 func save() -> bool:
-	# Write to a temp file first so a crash mid-write can't corrupt the save.
 	var temp_path: String = save_location + ".tmp"
 	var file := FileAccess.open(temp_path, FileAccess.WRITE)
 	if file == null:
@@ -145,9 +135,6 @@ func load_data() -> Dictionary:
 		return get_default_data()
 	return _merge_with_defaults(get_default_data(), json.data)
 
-## Fills in anything missing from older saves and fixes types. JSON turns every
-## number into a float, so values whose default is an int are converted back.
-## Keys that aren't in the defaults are kept as they are.
 func _merge_with_defaults(defaults: Dictionary, loaded: Dictionary) -> Dictionary:
 	var result := {}
 	for key in defaults:

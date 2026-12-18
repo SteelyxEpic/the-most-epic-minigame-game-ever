@@ -1,9 +1,7 @@
 extends Node2D
 
-@onready var gearanim:AnimationPlayer = $Gear/AnimationPlayer
 @onready var gear:Sprite2D = $Gear
 @onready var traveller:Sprite2D = $Traveller
-@onready var travelleranim:AnimationPlayer = $Traveller/AnimationPlayer
 @onready var achieve:TextureButton = $acheivements
 @onready var shop:TextureButton = $shop
 @onready var buttoncontainer: VBoxContainer = $VBoxContainer
@@ -30,7 +28,7 @@ func _ready() -> void:
 			i.scale += Vector2(0.05, 0.05)
 			)
 	shop.pressed.connect(func():
-		Transtition.trans("shop"))
+		Transtition.trans("shop", "res://lofichill.mp3"))
 	achieve.pressed.connect(func():
 		Transtition.trans("achievements"))
 
@@ -43,8 +41,6 @@ func _on_button_3_pressed() -> void:
 	Global.lives = 5
 	Global.lost = false
 	Global.minigames_done = 0
-	for i in buttoncontainer.get_children():
-		i.disabled = true
 	Transtition.trans("modeselect")
 
 
@@ -60,8 +56,6 @@ func _on_button_2_pressed() -> void:
 func _on_button_2_mouse_entered():
 	if current_tween:
 		current_tween.kill()
-
-	gearanim.play("gearspin")
 	current_tween = create_tween()
 	current_tween.tween_property(gear, "global_position:x", 975, 0.5)
 
@@ -76,7 +70,6 @@ func _on_button_2_mouse_exited():
 func _on_button_3_mouse_entered() -> void:
 	if play_tween:
 		play_tween.kill()
-	travelleranim.play("hover")
 	play_tween = create_tween()
 	play_tween.tween_property(traveller, "global_position:x", 150, 0.5)
 

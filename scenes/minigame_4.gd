@@ -18,6 +18,7 @@ func _ready() -> void:
 		await get_tree().process_frame
 	Global.minigame4.connect(click)
 	await wait(1/Global.speed)
+	@warning_ignore("integer_division")
 	for i in range((Global.minigames_done)/2 + 3):
 		arrow.show()
 		var temp = randi_range(1, 4)

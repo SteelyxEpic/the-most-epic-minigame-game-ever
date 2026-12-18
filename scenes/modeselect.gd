@@ -22,9 +22,6 @@ func _ready() -> void:
 
 func _on_button_3_pressed() -> void:
 	Acheivements.alerts = []
-	option.disabled = true
-	button.disabled = true
-	$OptionButton2.disabled = true
 	if Global.difficulty == Global.Difficulty.HELL:
 		Global.lives = 1
 	Transtition.trans("level_scene")

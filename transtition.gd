@@ -5,7 +5,8 @@ var transtitioning: bool
 @onready var transtition: Sprite2D = $CanvasLayer/Transtition
 
 
-func trans(scene: String):
+func trans(scene: String, change_music_path = "res://alexguz-funk-amp-breakbeat-541097.mp3"):
+	get_viewport().gui_disable_input = true
 	if tween:
 		tween.kill()
 	transtition.position.x = 2100.0
@@ -28,16 +29,15 @@ func trans(scene: String):
 	Powerups.find_child("watch").disabled = not scene.contains("minigame")
 	Powerups.find_child("skip").disabled = not scene.contains("minigame")
 	Powerups.find_child("heart").disabled = not scene.contains("level_scene")
-	await get_tree().change_scene_to_file("res://scenes/"+ scene + ".tscn")
-	
-	
+	get_tree().change_scene_to_file("res://scenes/"+ scene + ".tscn")
 	tween.kill()
 	tween = create_tween()
 	tween.tween_property(transtition, "position:x", -900, 1/Global.speed)
-	await get_tree().create_timer(1/Global.speed).timeout
-	#Music.add_to_button(get_tree().current_scene)
+	Music.change(change_music_path)
+	await tween.finished
 	transtition.position.x = 2100.0
 	transtitioning = false
+	get_viewport().gui_disable_input = false
 	if scene == "title_screen":
 		Acheivements.appear()
 	
