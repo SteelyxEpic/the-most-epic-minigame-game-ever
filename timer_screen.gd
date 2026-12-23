@@ -50,6 +50,8 @@ func _ready() -> void:
 		await Timer(5.0 / Global.speed) # using the function created
 		Global.data["achieve"]["minigames_played"] += 1
 		Global.data["coins"] += 1
+		if not Global.data["minigameunlocked"].has(str(next)):
+			Global.data["minigameunlocked"].append(str(next))
 		Transtition.trans("minigame_" + str(next))
 
 

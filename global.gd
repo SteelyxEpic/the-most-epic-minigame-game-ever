@@ -88,6 +88,7 @@ func get_default_data() -> Dictionary:
 		"Difficulty": [0],
 		"coins": 0,
 		"powerups": {"skip": 1, "watch": 0, "heart": 0},
+		"minigameunlocked":[],
 		"Settings": {"SFX": 1.0, "Music": 1.0, "Rounds": 10},
 		"achieve": {
 			"minigames_played": 0,

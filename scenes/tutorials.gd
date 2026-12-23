@@ -25,10 +25,18 @@ func prev():
 	datachange()
 	
 func datachange():
-	$title.text = Global.minigamesinfo[index]["name"]
-	$desc.text = Global.minigamesinfo[index]["description"]
-	$play.text = Global.minigamesinfo[index]["how_to_play"]
-	$TextureRect.texture = load("res://minigameimages/" + str(index + 1) +  ".png")
+	if Global.data["minigameunlocked"].has(str(index + 1)):
+		$title.text = Global.minigamesinfo[index]["name"]
+		$desc.text = Global.minigamesinfo[index]["description"]
+		$play.text = Global.minigamesinfo[index]["how_to_play"]
+		$TextureRect.texture = load("res://minigameimages/" + str(index + 1) +  ".png")
+		$test.disabled = false
+	else:
+		$title.text = "Not Unlocked!~"
+		$desc.text = "Go play some more games to unlock it!~"
+		$play.text = "-"
+		$TextureRect.texture = null
+		$test.disabled = true
 
 func test():
 	Global.test = true

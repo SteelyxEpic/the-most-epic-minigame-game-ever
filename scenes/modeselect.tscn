@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://cug4fkj4ngxb7" path="res://arrow.png" id="4_8edr3"]
 [ext_resource type="Texture2D" uid="uid://bhau1ar3bomdc" path="res://mode.png" id="4_efpdb"]
 [ext_resource type="FontFile" uid="uid://lr7lj15ohjhc" path="res://Firsttest-Regular.ttf" id="5_p58nc"]
+[ext_resource type="Texture2D" uid="uid://bsqii3e33pkmn" path="res://plane.png" id="6_gyj2k"]
+[ext_resource type="Texture2D" uid="uid://bs15xa5agho7i" path="res://controller.png" id="8_cwkfe"]
 
 [sub_resource type="Animation" id="Animation_efpdb"]
 length = 0.001
@@ -103,12 +105,14 @@ mouse_filter = 2
 
 [node name="OptionButton" type="OptionButton" parent="." unique_id=1003066579]
 offset_left = 333.0
-offset_top = 228.0
-offset_right = 857.0
-offset_bottom = 307.0
+offset_top = 241.0
+offset_right = 860.0
+offset_bottom = 346.0
 theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 50
+theme_override_icons/icon = ExtResource("6_gyj2k")
 alignment = 1
+expand_icon = true
 selected = 0
 item_count = 5
 popup/item_0/text = "Prologue"
@@ -162,19 +166,22 @@ popup/item_2/id = 2
 popup/item_2/disabled = true
 
 [node name="Button3" type="Button" parent="." unique_id=1269412452]
-offset_left = 455.0
-offset_top = 484.0
-offset_right = 718.0
-offset_bottom = 601.0
+offset_left = 401.0
+offset_top = 487.0
+offset_right = 796.0
+offset_bottom = 604.0
 theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 60
 text = "Ready!"
+icon = ExtResource("8_cwkfe")
+expand_icon = true
 
 [node name="Button" type="Button" parent="." unique_id=819999015]
-offset_left = 21.0
-offset_top = 569.0
-offset_right = 172.0
-offset_bottom = 627.0
+custom_minimum_size = Vector2(100, 100)
+offset_left = 22.0
+offset_top = 536.0
+offset_right = 173.0
+offset_bottom = 636.0
 theme_override_fonts/font = ExtResource("5_p58nc")
 theme_override_font_sizes/font_size = 50
 text = "Back"
