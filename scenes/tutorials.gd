@@ -25,7 +25,7 @@ func prev():
 	datachange()
 	
 func datachange():
-	if Global.data["minigameunlocked"].has(str(index + 1)):
+	if Global.data["minigameunlocked"].has(index + 1):
 		$title.text = Global.minigamesinfo[index]["name"]
 		$desc.text = Global.minigamesinfo[index]["description"]
 		$play.text = Global.minigamesinfo[index]["how_to_play"]

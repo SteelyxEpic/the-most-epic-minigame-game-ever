@@ -3,6 +3,8 @@ extends Node2D
 var tween: Tween
 var transtitioning: bool
 @onready var transtition: Sprite2D = $CanvasLayer/Transtition
+const FANFARE = preload("uid://cknqb52l47xqh")
+const DISSAPOINTMENT = preload("uid://wyx6mkfl3ufu")
 
 
 func trans(scene: String, change_music_path = "res://alexguz-funk-amp-breakbeat-541097.mp3"):
@@ -14,8 +16,12 @@ func trans(scene: String, change_music_path = "res://alexguz-funk-amp-breakbeat-
 	if scene == "level_scene":
 		if Global.test:
 			scene = "tutorials"
-		if Global.lost == true:
-			print("s")
+		elif Global.lost:
+			$AudioStreamPlayer2D.stream = DISSAPOINTMENT
+			$AudioStreamPlayer2D.play()
+			await $AudioStreamPlayer2D.finished
+		elif not Global.lost:
+			$AudioStreamPlayer2D.stream = FANFARE
 			$AudioStreamPlayer2D.play()
 			await $AudioStreamPlayer2D.finished
 	tween = create_tween()
